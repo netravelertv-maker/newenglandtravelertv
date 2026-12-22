@@ -50,9 +50,9 @@ window.NET_SCHEDULE = {
     { network: "NESN", date: "2026-12-15", time: "11:30 PM", ep: 38, title: "G-Plane" },
     { network: "NESN", date: "2026-12-20", time: "8:00 AM", ep: 31, title: "Winter Wonderland" },
     { network: "NESN", date: "2026-12-20", time: "10:30 PM", ep: 17, title: "Polar Express: Journey to the North Pole" },
-    { network: "NESN", date: "2026-12-24", time: "10:00 PM", ep: 31, title: "Winter Wonderland" },
+    { network: "NESN", date: "2026-12-24", time: "10:00 PM", ep: 39, title: "G. Bear", isNew: true },
     { network: "NESN", date: "2026-12-24", time: "10:30 PM", ep: 17, title: "Polar Express: Journey to the North Pole" },
-    { network: "NESN", date: "2026-12-27", time: "8:00 AM", title: "Brand-New Episode", isNew: true },
+    { network: "NESN", date: "2026-12-27", time: "8:00 AM", ep: 39, title: "G. Bear" },
     // NESN+
     { network: "NESN+", date: "2026-12-05", time: "12:30 AM", ep: 17, title: "Polar Express: Journey to the North Pole" },
     { network: "NESN+", date: "2026-12-06", time: "12:30 AM", ep: 1, title: "New England Dogsledding Adventure" },
