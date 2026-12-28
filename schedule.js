@@ -67,6 +67,19 @@ window.NET_SCHEDULE = {
     { network: "NESN+", date: "2026-12-27", time: "12:30 AM", ep: 31, title: "Winter Wonderland" },
     { network: "NESN+", date: "2026-12-28", time: "12:30 AM", ep: 1, title: "New England Dogsledding Adventure" },
     // ---- JANUARY 2027 (through Feb 1) ----
+    // NESN
+    { network: "NESN", date: "2027-01-03", time: "8:00 AM", ep: 39, title: "G. Bear" },
+    { network: "NESN", date: "2027-01-10", time: "8:00 AM", ep: 33, title: "Witch Way to Salem?" },
+    { network: "NESN", date: "2027-01-11", time: "12:30 AM", ep: 32, title: "The Los Angeles Traveler" },
+    { network: "NESN", date: "2027-01-15", time: "11:00 PM", ep: 39, title: "G. Bear" },
+    { network: "NESN", date: "2027-01-15", time: "11:30 PM", ep: 31, title: "Winter Wonderland" },
+    { network: "NESN", date: "2027-01-17", time: "8:00 AM", ep: 37, title: "Ready to Fly" },
+    { network: "NESN", date: "2027-01-17", time: "10:30 PM", ep: 39, title: "G. Bear" },
+    { network: "NESN", date: "2027-01-21", time: "1:00 AM", ep: 38, title: "G-Plane" },
+    { network: "NESN", date: "2027-01-23", time: "1:00 PM", ep: 39, title: "G. Bear" },
+    { network: "NESN", date: "2027-01-24", time: "8:00 AM", ep: 24, title: "Magically Delicious" },
+    { network: "NESN", date: "2027-01-25", time: "12:30 AM", ep: 28, title: "Flying Over Chatham" },
+    { network: "NESN", date: "2027-01-31", time: "8:00 AM", ep: 29, title: "Sweet Life on Cape Cod" },
     // NESN+
     { network: "NESN+", date: "2027-01-02", time: "12:30 AM", ep: 24, title: "Magically Delicious" },
     { network: "NESN+", date: "2027-01-03", time: "12:30 AM", ep: 33, title: "Witch Way to Salem?" },
