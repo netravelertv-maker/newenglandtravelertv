@@ -372,3 +372,5 @@ button.btn--ghost { cursor: pointer; background: transparent; }
 .sched-month td::before { content: ""; display: inline-block; width: 22px; height: 4px; background: var(--orange); vertical-align: middle; margin-right: 12px; transform: translateY(-2px); }
 .sched-month + .sched-row td { border-top: 0; }
 @media (max-width: 720px) { .sched-month td { display: block; font-size: 1.2rem; padding: 12px 16px !important; } }
+
+.sched-legend [hidden] { display: none; }

@@ -28,11 +28,16 @@
     (months[0].split('-')[0] === months[months.length - 1].split('-')[0]
       ? FULL[+months[0].split('-')[1] - 1] + ' & ' + label(months[months.length - 1])
       : label(months[0]) + ' & ' + label(months[months.length - 1]));
-  if (months.length > 2) title = label(months[0]) + ' Onward';
+  if (months.length > 2) {
+    // Three months showing: headline the one with the most airings
+    var tally = function (k) { return list.filter(function (x) { return x.p.y + '-' + x.p.m === k; }).length; };
+    title = label(months.slice().sort(function (a, b) { return tally(b) - tally(a); })[0]);
+  }
   document.querySelector('[data-sched-month]').textContent = title;
   ['NESN', 'NESN+'].forEach(function (n) {
     var c = list.filter(function (x) { return x.a.network === n; }).length;
     var el = document.querySelector('[data-count="' + n + '"]'); if (el) el.textContent = c + (c === 1 ? ' airing' : ' airings');
+    if (el && !c) { el.hidden = true; el.previousElementSibling.hidden = true; } // no dates listed for this network right now
   });
 
   var groups = [];
